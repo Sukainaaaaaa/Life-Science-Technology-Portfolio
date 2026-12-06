@@ -73,8 +73,8 @@ URS-031	                         |                       The system shall preven
 
 ## 9. Revision History
 |Version	|Date	|Author	|Description of changes|
-|--|--|
+|--|--|--|--|
 |0.1	|2026-12-07|	Me	|Initial draft of the URS.|
-|0.2|	2026-12-07|	Me	|Corrected requirement IDs, improved formatting, clarified dispensing time and added operational requirements.|
-|0.3| 2026-12-07|  Me|  Updated formatting and corrected requirement IDs in the User Requirements Specification document. Added a new requirement for maximum dispensing time.|
+|0.2|	2026-12-07|	Me	  |Corrected requirement IDs, improved formatting, clarified dispensing time and added operational requirements.
+|0.3| 2026-12-07|  Me|  Updated formatting and corrected requirement IDs in the User Requirements Specification document. Added a new requirement for maximum dispensing time.
 |0.4| 2026-12-07| Me | Added requirement URS-032 for automatic dispensing stop based on time.

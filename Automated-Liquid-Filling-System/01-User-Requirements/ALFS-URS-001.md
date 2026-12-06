@@ -2,20 +2,20 @@
 **Status:** Draft
 **Version:** 0.3
 
-1. Purpose
+## 1. Purpose
 The purpose of this document is to define the user requirements for the developments
 of an automated liquid filling system.
 
-2. Intended Use
+## 2. Intended Use
 The system is inteded to automatically dispense a predefined quantity of water into a container,
 verify the dispensed quantity against established acceptance criteria
 and record filling results for traceability. 
 
-3. Scope
+## 3. Scope
 The system includes container detection, weight measurement, automated liquid dispensing,
 filling verification, operator interaction and electronic recording of filling results.
 
-4. Functional Requirements
+## 4. Functional Requirements
 |ID                              |                         User Requirement|
 |--|--|
 |URS-001                          |                        The system shall automatically detect a bottle placed underneath the dispensing nozzle.|
@@ -26,7 +26,7 @@ filling verification, operator interaction and electronic recording of filling r
 |URS-006                          |                        The system shall display PASS or FAIL based on predefined acceptance criteria.|
 |URS-007                          |                        The system shall store filling results for traceability.|
 
-6. Safety, Fault Handling and Recovery Requirements 
+## 5. Safety, Fault Handling and Recovery Requirements 
 |ID                              |                         User Requirement|
 |--|--|
 |URS-008                          |                        The system shaall prevent pump activation and display an error message if no bottle is detected when the operator initiates a filling cycle.
@@ -41,14 +41,14 @@ filling verification, operator interaction and electronic recording of filling r
 |URS-017                          |                        The system shall prevent initiation of a new filling cycle while a previous filling record remains unsolved.
 |URS-018                          |                        The system shall require operator acknowledgement and resolution of active faults before permitting a new filling cycle. 
 
-8. Performance Requirements
+## 6. Performance Requirements
 |ID                              |                         User Requirement|
 |--|--|
 URS-019                          |                       The system shall have an initial target filling volume of 100 mL of water.
 URS-020                          |                       The system shall classify a dispensed volume between 98 and 102 mL, inclusive, as meeting the volume acceptance criteria.
 URS-021                          |                       The system shall complete a normal dispensing operation wihin 30 seconds. beginning when water enters the bottle and when it stops. 
 
-10. Data and Traceability Requirements
+## 7. Data and Traceability Requirements
 |ID                              |                         User Requirement|
 |--|--|
 URS-022                          |                       Each filling cycle shall be assigned a unique identifier before dispensing begins.
@@ -57,7 +57,7 @@ URS-024                          |                       The system shall retain
 URS-025                          |                       The system shall prevent duplicate filling records during recovery or retry operations.
 
 
-12. Operational Requirements
+## 8. Operational Requirements
 |ID                              |                         User Requirement|
 |--|--|
 URS-026	                         |                       The operator shall be able to manually initiate a filling cycle.
@@ -67,4 +67,13 @@ URS-029                          |                       The operator shall be a
 URS-030	                         |                       The system shall support calibration of the weight measurement system.
 URS-031	                         |                       The system shall prevent repeated filling of the same bottle without a new operator initiation and bottle removal.
 
+## Added Requirements after revision
+|ID                              |                         User Requirement|
+|--|--|
+URS-032                                                  The system shall automatically stop dispensing if the maximum permitted dispensing time is exceeded.
 
+## 9. Revision History
+Version	Date	Author	Description of changes
+0.1	2026-12-07	Me	Initial draft of the URS.
+0.2	2026-12-07	Me	Corrected requirement IDs, improved formatting, clarified dispensing time and added operational requirements.
+0.3 2026-12-07  Me  Updated formatting and corrected requirement IDs in the User Requirements Specification document. Added a new requirement for maximum dispensing time.

@@ -1,12 +1,12 @@
 Terminology 
 
 |Term                 | Meaning |
-|--|
-|Interlock             | A condition that permits or prevents an operation |
-|Fail-safe             | Bringing equipment into a defined safe condition following a failure |
-|Fault detection       | Identifying abnormal system behavior |
-|Root cause            | The underlying reason a failure occured |
-|Acceptance criteria   | Predefined conditions for determining whether a result is acceptable |
-|Traceability          | Ability to reconstruct the history of an operation |
-|Fault recovery        | Controlled restoration of normal operation |
-|State machine         | Control logic based on defioned operating states and transitions | 
+|--|--|
+|Interlock             | A condition that permits or prevents an operation 
+|Fail-safe             | Bringing equipment into a defined safe condition following a failure 
+|Fault detection       | Identifying abnormal system behaviour
+|Root cause            | The underlying reason a failure occured 
+|Acceptance criteria   | Predefined conditions for determining whether a result is acceptable 
+|Traceability          | Ability to reconstruct the history of an operation 
+|Fault recovery        | Controlled restoration of normal operation 
+|State machine         | Control logic based on defioned operating states and transitions 

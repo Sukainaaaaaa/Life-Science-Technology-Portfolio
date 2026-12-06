@@ -40,6 +40,8 @@ filling verification, operator interaction and electronic recording of filling r
 |URS-016                          |                        The system shall retain unsaved filling record in persistent storage for subsequent recovery, where storage remains available,
 |URS-017                          |                        The system shall prevent initiation of a new filling cycle while a previous filling record remains unsolved.
 |URS-018                          |                        The system shall require operator acknowledgement and resolution of active faults before permitting a new filling cycle. 
+|URS-032                          |                         The system shall automatically stop dispensing if the maximum permitted dispensing time is exceeded.
+
 
 ## 6. Performance Requirements
 |ID                              |                         User Requirement|
@@ -67,13 +69,12 @@ URS-029                          |                       The operator shall be a
 URS-030	                         |                       The system shall support calibration of the weight measurement system.
 URS-031	                         |                       The system shall prevent repeated filling of the same bottle without a new operator initiation and bottle removal.
 
-## Added Requirements after revision
-|ID                              |                         User Requirement|
-|--|--|
-URS-032                                                  The system shall automatically stop dispensing if the maximum permitted dispensing time is exceeded.
+
 
 ## 9. Revision History
-Version	Date	Author	Description of changes
-0.1	2026-12-07	Me	Initial draft of the URS.
-0.2	2026-12-07	Me	Corrected requirement IDs, improved formatting, clarified dispensing time and added operational requirements.
-0.3 2026-12-07  Me  Updated formatting and corrected requirement IDs in the User Requirements Specification document. Added a new requirement for maximum dispensing time.
+|Version	|Date	|Author	|Description of changes|
+|--|--|
+|0.1	|2026-12-07|	Me	|Initial draft of the URS.|
+|0.2|	2026-12-07|	Me	|Corrected requirement IDs, improved formatting, clarified dispensing time and added operational requirements.|
+|0.3| 2026-12-07|  Me|  Updated formatting and corrected requirement IDs in the User Requirements Specification document. Added a new requirement for maximum dispensing time.|
+|0.4| 2026-12-07| Me | Added requirement URS-032 for automatic dispensing stop based on time.
